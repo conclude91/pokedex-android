@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pokedex</string>
+    <string name="hero_title">Temukan Pokemon Favoritmu</string>
+    <string name="hero_subtitle">Cari berdasarkan nama, lihat gambar, dan simpan bookmark lokal.</string>
+    <string name="search_hint">Cari nama Pokemon, contoh: pikachu</string>
+    <string name="search">Cari</string>
+    <string name="pokemon_number_format">#%1$03d</string>
+    <string name="add_bookmark">Tambah bookmark</string>
+    <string name="remove_bookmark">Hapus bookmark</string>
+    <string name="empty_default">Belum ada data Pokemon.</string>
+    <string name="bookmark_label">Bookmark</string>
+</resources>

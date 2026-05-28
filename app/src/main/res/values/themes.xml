@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<style name="Theme.Pokedex" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    <item name="colorPrimary">@color/pokedex_red</item>
+    <item name="colorPrimaryVariant">@color/pokedex_red_dark</item>
+    <item name="colorOnPrimary">@android:color/white</item>
+    <item name="colorSecondary">@color/pokedex_blue</item>
+    <item name="android:statusBarColor">@color/pokedex_red_dark</item>
+    <item name="android:navigationBarColor">@color/background</item>
+    <item name="android:windowLightNavigationBar">true</item>
+    <item name="android:fontFamily">sans</item>
+    <item name="android:windowBackground">@color/background</item>
+</style>
+</resources>

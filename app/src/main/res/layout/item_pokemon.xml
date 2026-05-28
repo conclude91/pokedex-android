@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+        <variable
+            name="pokemon"
+            type="com.example.pokedex.domain.model.PokemonUiModel" />
+    </data>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginVertical="8dp"
+        app:cardBackgroundColor="@color/surface"
+        app:cardCornerRadius="22dp"
+        app:cardElevation="3dp"
+        app:strokeColor="@color/divider"
+        app:strokeWidth="1dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="112dp"
+            android:padding="14dp">
+
+            <ImageView
+                android:id="@+id/pokemonImageView"
+                android:layout_width="84dp"
+                android:layout_height="84dp"
+                android:background="@drawable/bg_pokemon_image"
+                android:contentDescription="@{pokemon.displayName}"
+                android:padding="8dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:pokemonImage="@{pokemon.imageUrl}" />
+
+            <TextView
+                android:id="@+id/pokemonNumberTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_chip"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"
+                android:textColor="@color/pokedex_red_dark"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toEndOf="@id/pokemonImageView"
+                app:layout_constraintTop_toTopOf="@id/pokemonImageView"
+                app:pokemonNumber="@{pokemon.id}" />
+
+            <TextView
+                android:id="@+id/pokemonNameTextView"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="12dp"
+                android:text="@{pokemon.displayName}"
+                android:textColor="@color/text_primary"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@id/pokemonImageView"
+                app:layout_constraintEnd_toStartOf="@id/bookmarkButton"
+                app:layout_constraintStart_toEndOf="@id/pokemonImageView"
+                app:layout_constraintTop_toBottomOf="@id/pokemonNumberTextView" />
+
+            <ImageButton
+                android:id="@+id/bookmarkButton"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:padding="12dp"
+                android:contentDescription="@string/add_bookmark"
+                app:bookmarkSelected="@{pokemon.bookmarked}"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+</layout>
